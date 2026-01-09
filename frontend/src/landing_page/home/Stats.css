@@ -1,0 +1,111 @@
+/* ===== Stats Section ===== */
+.statsContainer {
+    background-color: #ffffff;
+    /* padding: 120px 0; */
+}
+
+/* Center wrapper */
+.statsContainer .container {
+    display: flex;
+    justify-content: center;
+}
+
+/* Two-column layout */
+.statsContainer .row {
+    max-width: 1200px;
+    display: flex;
+    align-items: flex-start;   /* LEFT alignment */
+    gap: 100px;
+}
+
+/* LEFT TEXT COLUMN */
+.statsContainer .col1 {
+    flex: 1;
+    text-align: left;          /* lines start from left */
+}
+
+.statsContainer .col1 h1 {
+    font-size: 2.7rem;
+    font-weight: 450;
+    color: #222;
+    margin-bottom: 30px;
+}
+
+.statsContainer .col1 h4 {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #387ed1;
+    margin: 26px 0 8px;
+}
+
+.statsContainer .col1 p {
+    font-size: 1.05rem;
+    color: #555;
+    line-height: 1.7;
+    margin: 0;
+    max-width: 520px;   /* keeps clean left alignment */
+}
+
+/* RIGHT IMAGE COLUMN */
+.statsContainer .col2 {
+    flex: 1;
+    text-align: left;
+}
+
+.statsContainer .col2 img {
+    width: 100%;
+    max-width: 620px;   
+    margin-top: 2rem;
+    margin-bottom: 24px;
+}
+
+/* LINKS BELOW IMAGE */
+.statsContainer .col2 div {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+    justify-content: center;
+}
+
+.statsContainer .col2 a {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #387ed1;
+    text-decoration: none;
+}
+
+.statsContainer .col2 a:hover {
+    color: rgba(29, 7, 7, 0.906);
+}
+
+/* FontAwesome arrow spacing */
+.statsContainer svg {
+    margin-left: 6px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+    .statsContainer .row {
+        flex-direction: column;
+        gap: 60px;
+    }
+
+    .statsContainer .col1 p {
+        max-width: 100%;
+    }
+
+    .statsContainer .col2 img {
+        max-width: 480px;
+    }
+
+    .statsContainer .col2 div {
+        justify-content: flex-start;
+    }
+}
+.statsContainer .col2 img {
+    transition: transform 0.4s ease;
+}
+
+.statsContainer .col2 img:hover {
+    transform: translateY(-8px);
+}

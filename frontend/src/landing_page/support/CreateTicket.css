@@ -1,0 +1,111 @@
+.CreateTicketContainer {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  max-width: 1200px;
+  margin: 20px auto;
+}
+
+.CreateTicketContainer .conatiner {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.CreateTicketContainer .row1,
+.CreateTicketContainer .row2 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.CreateTicketContainer .col1,
+.CreateTicketContainer .col2,
+.CreateTicketContainer .col3 {
+  flex: 1;
+  min-width: 300px;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.CreateTicketContainer .col1:hover,
+.CreateTicketContainer .col2:hover,
+.CreateTicketContainer .col3:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.CreateTicketContainer h4 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #eaeaea;
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.CreateTicketContainer h4 svg {
+  color: #3498db;
+}
+
+.CreateTicketContainer a {
+  display: block;
+  color: #34495e;
+  text-decoration: none;
+  padding: 8px 0;
+  font-size: 15px;
+  transition: all 0.2s ease;
+  border-left: 3px solid transparent;
+  padding-left: 10px;
+}
+
+.CreateTicketContainer a:hover {
+  color: #2980b9;
+  border-left: 3px solid #2980b9;
+  padding-left: 15px;
+  background-color: #f8fafc;
+}
+
+/* Icon-specific colors */
+.CreateTicketContainer h4 .fa-circle-plus { color: #27ae60; }
+.CreateTicketContainer h4 .fa-user { color: #8e44ad; }
+.CreateTicketContainer h4 .fa-user-plus { color: #e74c3c; }
+.CreateTicketContainer h4 .fa-money-bill-1 { color: #f39c12; }
+.CreateTicketContainer h4 .fa-terminal { color: #16a085; }
+.CreateTicketContainer h4 .fa-coins { color: #d35400; }
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .CreateTicketContainer .col1,
+  .CreateTicketContainer .col2,
+  .CreateTicketContainer .col3 {
+    min-width: 280px;
+  }
+}
+
+@media (max-width: 768px) {
+  .CreateTicketContainer {
+    padding: 20px;
+  }
+  
+  .CreateTicketContainer .row1,
+  .CreateTicketContainer .row2 {
+    flex-direction: column;
+    gap: 25px;
+  }
+  
+  .CreateTicketContainer .col1,
+  .CreateTicketContainer .col2,
+  .CreateTicketContainer .col3 {
+    min-width: 100%;
+  }
+}

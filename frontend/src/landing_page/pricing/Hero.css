@@ -1,0 +1,80 @@
+.PricingHeroContainer {
+  padding: 80px 0;
+  background-color: #ffffff;
+}
+
+.PricingHeroContainer .container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ---------- Row 1 ---------- */
+.PricingHeroContainer .row1 {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.PricingHeroContainer .row1 h1 {
+  font-size: 42px;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.PricingHeroContainer .row1 p {
+  font-size: 18px;
+  color: #666;
+}
+
+/* ---------- Row 2 ---------- */
+.PricingHeroContainer .row2 {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* Columns */
+.PricingHeroContainer .row2 > div {
+  flex: 1;
+  min-width: 280px;
+  text-align: center;
+  padding: 20px;
+}
+
+/* BIG IMAGES */
+.PricingHeroContainer .row2 img {
+  width: 70%;
+  height: auto;
+  margin-bottom: 25px;
+}
+
+/* Headings */
+.PricingHeroContainer .row2 h1 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* Paragraphs */
+.PricingHeroContainer .row2 p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .PricingHeroContainer .row2 {
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  .PricingHeroContainer .row1 h1 {
+    font-size: 32px;
+  }
+
+  .PricingHeroContainer .row2 img {
+    width: 130px;
+  }
+}

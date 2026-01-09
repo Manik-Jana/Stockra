@@ -1,0 +1,78 @@
+/* ===== Navbar ===== */
+.NavbarComponent {
+    background-color: #ffffff;
+    padding: 3px 0;
+    border-bottom: 1px solid #eee;
+    position:sticky;
+    top: 0;
+}
+
+/* Layout */
+.NavbarComponent .container {
+    display: flex;
+    justify-content: center;
+}
+
+.NavbarComponent .row {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    align-items: center;
+}
+
+/* LOGO + TEXT */
+.NavbarComponent .Logo {
+    display: flex;
+    align-items: center;   /* vertical alignment */
+    gap: 8px;
+    margin-right: auto;   /* push nav links to right */
+}
+
+/* Logo image size */
+.NavbarComponent .Logo img {
+    height: 28px;
+    /* width: auto; */
+    
+    
+}
+
+/* Brand name size */
+.NavbarComponent .Logo h5 {
+    font-size: 1.1rem;     /* MATCHES image visually */
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin: 0;
+    line-height: 1;        /* IMPORTANT for equal height */
+    color: #222;
+}
+
+/* NAV LINKS */
+.NavbarComponent .nav-link {
+    margin-left: 28px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #333;
+    text-decoration: none;
+}
+
+.NavbarComponent .nav-link:hover {
+    color: #387ed1;
+}
+
+/* MENU BAR (MOBILE ICON) */
+.NavbarComponent .bar {
+    margin-left: 30px;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+    .NavbarComponent .nav-link {
+        display: none;
+    }
+
+    .NavbarComponent .bar {
+        display: block;
+    }
+}

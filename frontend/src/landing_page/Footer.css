@@ -1,0 +1,205 @@
+/* Footer Container Styles */
+.FooterContainer {
+  background-color: #ffffff;
+  border-top: 1px solid #eaeaea;
+  padding: 3rem 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.FooterContainer .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+/* Row 1 - Main Footer Content */
+.FooterContainer .row1 {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr 1fr;
+  gap: 3rem;
+  width: 100%;
+}
+
+/* Column 1 - Logo and Copyright */
+.FooterContainer .col1 {
+  display: flex;
+  flex-direction: column;
+}
+
+.FooterContainer .Logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.FooterContainer .Logo img {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1px solid #eaeaea;
+}
+
+.FooterContainer .Logo .nav-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.FooterContainer .Logo h5 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #2563eb;
+  margin: 0;
+  line-height: 1;
+  letter-spacing: -0.5px;
+}
+
+.FooterContainer .col1 p {
+  color: #6b7280;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 0;
+  max-width: 280px;
+}
+
+/* Columns 2-5 - Links Sections */
+.FooterContainer .col2,
+.FooterContainer .col3,
+.FooterContainer .col4,
+.FooterContainer .col5 {
+  display: flex;
+  flex-direction: column;
+}
+
+.FooterContainer .col2 p,
+.FooterContainer .col3 p,
+.FooterContainer .col4 p,
+.FooterContainer .col5 p {
+  color: #111827;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin: 0 0 1.25rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.FooterContainer .col2 a,
+.FooterContainer .col3 a,
+.FooterContainer .col4 a,
+.FooterContainer .col5 a {
+  color: #4b5563;
+  text-decoration: none;
+  font-size: 0.9rem;
+  line-height: 2.2;
+  transition: all 0.2s ease;
+  display: block;
+  padding: 0.1rem 0;
+}
+
+.FooterContainer .col2 a:hover,
+.FooterContainer .col3 a:hover,
+.FooterContainer .col4 a:hover,
+.FooterContainer .col5 a:hover {
+  color: #2563eb;
+  transform: translateX(2px);
+}
+
+/* Remove <br> spacing (use line-height instead) */
+.FooterContainer br {
+  display: none;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .FooterContainer .row1 {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.5rem;
+  }
+  
+  .FooterContainer .col1 {
+    grid-column: span 3;
+  }
+}
+
+@media (max-width: 768px) {
+  .FooterContainer .row1 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+  
+  .FooterContainer .col1 {
+    grid-column: span 2;
+  }
+  
+  .FooterContainer .col5 {
+    grid-column: span 2;
+  }
+  
+  .FooterContainer {
+    padding: 2.5rem 0;
+  }
+  
+  .FooterContainer .container {
+    padding: 0 1.5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .FooterContainer .row1 {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .FooterContainer .col1,
+  .FooterContainer .col5 {
+    grid-column: span 1;
+  }
+  
+  .FooterContainer .Logo {
+    justify-content: center;
+  }
+  
+  .FooterContainer .col2,
+  .FooterContainer .col3,
+  .FooterContainer .col4,
+  .FooterContainer .col5 {
+    text-align: center;
+  }
+  
+  .FooterContainer .col1 p {
+    text-align: center;
+    max-width: 100%;
+    margin: 0 auto;
+  }
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.FooterContainer {
+  animation: fadeIn 0.5s ease-out;
+}
+
+
+
+
+
+.FooterContainer .row2{
+    font-size: small;
+    color: #ab9f9f;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+.FooterContainer .row2 p{
+    font-size: small;
+  
+    color: #ab9f9f;
+}

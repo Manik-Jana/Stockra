@@ -1,0 +1,92 @@
+.ProdectsLeftContainer {
+  padding: 40px 0;
+  background-color: #fff;
+}
+
+.ProdectsLeftContainer .container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.ProdectsLeftContainer .row1 {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+/* Left image */
+.ProdectsLeftContainer .col1 {
+  flex: 1;
+}
+
+.ProdectsLeftContainer .col1 img {
+  width: 130%;
+  max-width: 480px;
+  display: block;
+}
+
+/* Right content */
+.ProdectsLeftContainer .col2 {
+  flex: 1;
+}
+
+.ProdectsLeftContainer .col2 h1 {
+  font-size: 32px;
+  font-weight: 400;
+  margin-bottom: 16px;
+  color: #1c1c1c;
+}
+
+.ProdectsLeftContainer .col2 p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 24px;
+}
+
+/* Links row */
+.unRow1 {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 24px;
+}
+
+.unRow1 a {
+  text-decoration: none;
+  font-size: 15px;
+  color: #387ed1;
+  font-weight: 500;
+}
+
+.unRow1 a:hover {
+  color: black;
+}
+
+/* App badges */
+.unRow2 {
+  display: flex;
+  gap: 20px;
+}
+
+.unRow2 img {
+  height: 42px;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .ProdectsLeftContainer .row1 {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .unRow1,
+  .unRow2 {
+    justify-content: center;
+  }
+
+  .ProdectsLeftContainer .col1 img {
+    margin: auto;
+  }
+}
